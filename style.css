@@ -6,13 +6,13 @@ body, html {
 
 .bgimg {
     /* Background image */
-    background-image: url('viewscreen1900x1080.jpg');
+    background-image: url('book-secret.jpg');
     /* Full-screen */
     height: 100%;
     /* Center the background image */
     background-position: center;
     /* Scale and zoom in the image */
-    background-size: cover;
+    background-size: contain;
     /* Add position: relative to enable absolutely positioned elements inside the image (place text) */
     position: relative;
     /* Add a white text color to all elements inside the .bgimg container */
